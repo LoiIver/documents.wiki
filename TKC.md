@@ -1,10 +1,29 @@
 ## JavaScript Общие вопросы
 
 1. Что такое замыкание в JS?
+**Порядок инициализации**
+Выполнение скрипта происходит в две фазы:
+На первой фазе происходит инициализация, подготовка к запуску.
+Во время инициализации скрипт сканируется на предмет объявления функций вида Function Declaration, а затем – на предмет объявления переменных var. Каждое такое объявление добавляется в window.
+Функции, объявленные как Function Declaration, создаются сразу работающими, а переменные – равными undefined.
+На второй фазе – собственно, выполнение.
+Присваивание (=) значений переменных происходит, когда поток выполнения доходит до соответствующей строчки кода, до этого они undefined.
+
+
 
 1. В чём отличие == и === в JS?
 
 1. Для чего используется конструкция "use strict"?
+Function Declaration при use strict видны только внутри блока, в котором объявлены. Так как код в учебнике выполняется в режиме use strict
+`// Function Declaration`
+`function sum(a, b) {`
+  `return a + b;`
+`}`
+
+`// Function Expression`
+`var sum = function(a, b) {`
+  `return a + b;`
+`}`
 
 1. Какой результат будет при делении строки на число?
 
@@ -20,9 +39,19 @@
 
 1. Какое отличие интерфейса от абстрактного класса?
 
-1. Может-ли абстрактный класс наследоваться от обычного класса?
-
+1. Может-ли абстрактный класс наследоваться от обычного класса?  Да, может
+https://dotnetfiddle.net/yJhoSQ
 1. Наш класс реализует 2 интерфейса. В обоих интерфейсах есть одинаковый метод. Как реализовать его в коде?
+explicit interface method implementation (EIMI)
+However, when the compiler
+generates the metadata for the method, its accessibility is set to private, preventing any code using an
+instance of the class from simply calling the interface method. The only way to call the interface
+method is through a variable of the interface’s type.
+Also note that an EIMI method cannot be marked as virtual and therefore cannot be overridden.
+This is because the EIMI method is not really part of the type’s object model; it’s a way of attaching an
+interface (set of behaviors or methods) onto a type without making the behaviors/methods obvious.
+When an interface method is explicitly implemented, it is no longer visible as a public member of the class
+
 
 1. Какое отличие между ключевыми словами constant и readonly?
 

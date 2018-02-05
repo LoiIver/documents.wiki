@@ -69,3 +69,23 @@ Keyword "this" is not valid in a static property, static method, or statuc ield 
 1. Во что разворачивается partial класс при компиляции?
 
 1. Чем отличается delegate от event?
+In the .NET Framework, callback functions are just as useful and pervasive as in unmanaged
+Windows programming. However, the .NET Framework provides a type-safe mechanism called
+delegates.
+`internal delegate void Feedback(Int32 value);`
+
+`Counter(1, 3, new Feedback(Program.FeedbackToConsole));`
+`Feedback fb1 = new Feedback(FeedbackToConsole);`
+`Feedback fbChain = null;`
+`fbChain = (Feedback) Delegate.Combine(fbChain, fb1);`
+`fbChain = (Feedback) Delegate.Combine(fbChain, fb2);`
+`Counter(1, 2, fbChain);`
+`fbChain = (Feedback)`
+`Delegate.Remove(fbChain, new Feedback(FeedbackToMsgBox));`
+
+`private static void Counter(Int32 from, Int32 to, Feedback fb) {`
+`if (fb != null)`
+`fb(val);`
+`}`
+
+

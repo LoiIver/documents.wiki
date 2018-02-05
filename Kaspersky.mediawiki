@@ -1,0 +1,60 @@
+«Классическое» объявление функции, о котором мы говорили до этого, вида function имя(параметры) {...}, называется в спецификации языка «Function Declaration».
+
+Function Declaration – функция, объявленная в основном потоке кода.
+Function Expression – объявление функции в контексте какого-либо выражения, например присваивания.
+Несмотря на немного разный вид, по сути две эти записи делают одно и то же:
+
+`// Function Declaration`
+`function sum(a, b) {`
+  `return a + b;`
+`}`
+
+`// Function Expression`
+`var sum = function(a, b) {`
+  `return a + b;`
+`}`
+
+
+ValidationModel
+
+
+IQueryable vs IEnumerable
+Decorator, Adaptor, Facade
+GC Dispose 
+Factorial 
+
+<table>
+<thead>
+<tr>
+<th><span data-ttu-id="434b2-154" translation="Class">Класс</span><span class="sxs-lookup"><span data-stu-id="434b2-154">Class</span></span></th>
+<th><span data-ttu-id="434b2-155" translation="Description">Описание:</span><span class="sxs-lookup"><span data-stu-id="434b2-155">Description</span></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="x-hidden-focus"><a class="xref" href="../../../api/system.collections.generic.dictionary-2" data-linktype="relative-path">Dictionary&lt;TKey,TValue&gt;</a></td>
+<td><span data-ttu-id="434b2-156" translation="Represents a collection of key/value pairs that are organized based on the key.">Предоставляет коллекцию пар «ключ-значение», которые упорядочены по ключу.</span><span class="sxs-lookup"><span data-stu-id="434b2-156">Represents a collection of key/value pairs that are organized based on the key.</span></span></td>
+</tr>
+<tr>
+<td><a class="xref" href="../../../api/system.collections.generic.list-1" data-linktype="relative-path">List&lt;T&gt;</a></td>
+<td><span data-ttu-id="434b2-157" translation="Represents a list of objects that can be accessed by index.">Представляет список объектов, доступных по индексу.</span><span class="sxs-lookup"><span data-stu-id="434b2-157">Represents a list of objects that can be accessed by index.</span></span> <span data-ttu-id="434b2-158" translation="Provides methods to search, sort, and modify lists.">Предоставляет методы для поиска по списку, его сортировки и изменения.</span><span class="sxs-lookup"><span data-stu-id="434b2-158">Provides methods to search, sort, and modify lists.</span></span></td>
+</tr>
+<tr>
+<td><a class="xref" href="../../../api/system.collections.generic.queue-1" data-linktype="relative-path">Queue&lt;T&gt;</a></td>
+<td><span data-ttu-id="434b2-159" translation="Represents a first in, first out (FIFO) collection of objects.">Представляет коллекцию объектов, которая обслуживается в порядке поступления (FIFO).</span><span class="sxs-lookup"><span data-stu-id="434b2-159">Represents a first in, first out (FIFO) collection of objects.</span></span></td>
+</tr>
+<tr>
+<td><a class="xref" href="../../../api/system.collections.generic.sortedlist-2" data-linktype="relative-path">SortedList&lt;TKey,TValue&gt;</a></td>
+<td><span data-ttu-id="434b2-160" translation="Represents a collection of key/value pairs that are sorted by key based on the associated IComparer<T> implementation.">Представляет коллекцию пар "ключ-значение", упорядоченных по ключу на основе реализации <a class="xref" href="../../../api/system.collections.generic.icomparer-1" data-linktype="relative-path">IComparer&lt;T&gt;</a>.</span><span class="sxs-lookup"><span data-stu-id="434b2-160">Represents a collection of key/value pairs that are sorted by key based on the associated <a class="xref" href="../../../api/system.collections.generic.icomparer-1" data-linktype="relative-path">IComparer&lt;T&gt;</a> implementation.</span></span></td>
+</tr>
+<tr>
+<td><a class="xref" href="../../../api/system.collections.generic.stack-1" data-linktype="relative-path">Stack&lt;T&gt;</a></td>
+<td><span data-ttu-id="434b2-161" translation="Represents a last in, first out (LIFO) collection of objects.">Представляет коллекцию объектов, которая обслуживается в обратном порядке (LIFO).</span><span class="sxs-lookup"><span data-stu-id="434b2-161">Represents a last in, first out (LIFO) collection of objects.</span></span></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+

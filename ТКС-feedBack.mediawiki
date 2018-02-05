@@ -3,7 +3,7 @@
 
 ### В чём разница между MVCController и WebAPIController
 (в разрезе WebAPI 2.0) 
-***
+
 
 [source](http://www.c-sharpcorner.com/UploadFile/9405d4/asp-net-mvc-vs-web-api-2/)
 1. API Controllers decouples code from serialization of results: 
@@ -22,6 +22,7 @@ HttpPut
 HttpPost
 HttpDelete
 
+MVC Controllers by default dispatch actions by name. A specific action name in a controller will directly map to the URL.
 
 1. Hosting
 

@@ -2,7 +2,9 @@
 
 
 ### В чём разница между MVCController и WebAPIController
-(в разрезе WebAPI 2.0
+(в разрезе WebAPI 2.0) 
+***
+
 [source](http://www.c-sharpcorner.com/UploadFile/9405d4/asp-net-mvc-vs-web-api-2/)
 1. API Controllers decouples code from serialization of results: 
 API: 

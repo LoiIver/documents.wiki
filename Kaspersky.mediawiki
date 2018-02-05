@@ -54,6 +54,34 @@ Factorial
 </tbody>
 </table>
 
+<p> <span data-ttu-id="434b2-169" translation="The classes in the System.Collections namespace do not store elements as specifically typed objects, but as objects of type Object." class="x-hidden-focus">Классы в пространстве имен <a class="xref" href="../../../api/system.collections" data-linktype="relative-path">System.Collections</a> хранят элементы не в виде конкретно типизированных объектов, а как объекты типа <code>Object</code>.</span><span class="sxs-lookup"><span data-stu-id="434b2-169">The classes in the <a class="xref" href="../../../api/system.collections" data-linktype="relative-path">System.Collections</a> namespace do not store elements as specifically typed objects, but as objects of type <code>Object</code>.</span></span>  </p>
+
+<table>
+<thead>
+<tr>
+<th><span data-ttu-id="434b2-172" translation="Class">Класс</span><span class="sxs-lookup"><span data-stu-id="434b2-172">Class</span></span></th>
+<th><span data-ttu-id="434b2-173" translation="Description">Описание:</span><span class="sxs-lookup"><span data-stu-id="434b2-173">Description</span></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a class="xref" href="../../../api/system.collections.arraylist" data-linktype="relative-path">ArrayList</a></td>
+<td><span data-ttu-id="434b2-174" translation="Represents an array of objects whose size is dynamically increased as required.">Представляет массив объектов, размер которого динамически увеличивается по мере необходимости.</span><span class="sxs-lookup"><span data-stu-id="434b2-174">Represents an array of objects whose size is dynamically increased as required.</span></span></td>
+</tr>
+<tr>
+<td><a class="xref" href="../../../api/system.collections.hashtable" data-linktype="relative-path">Hashtable</a></td>
+<td><span data-ttu-id="434b2-175" translation="Represents a collection of key/value pairs that are organized based on the hash code of the key.">Представляет коллекцию пар «ключ-значение», которые упорядочены по хэш-коду ключа.</span><span class="sxs-lookup"><span data-stu-id="434b2-175">Represents a collection of key/value pairs that are organized based on the hash code of the key.</span></span></td>
+</tr>
+<tr>
+<td><a class="xref" href="../../../api/system.collections.queue" data-linktype="relative-path">Queue</a></td>
+<td><span data-ttu-id="434b2-176" translation="Represents a first in, first out (FIFO) collection of objects.">Представляет коллекцию объектов, которая обслуживается в порядке поступления (FIFO).</span><span class="sxs-lookup"><span data-stu-id="434b2-176">Represents a first in, first out (FIFO) collection of objects.</span></span></td>
+</tr>
+<tr>
+<td><a class="xref" href="../../../api/system.collections.stack" data-linktype="relative-path">Stack</a></td>
+<td><span data-ttu-id="434b2-177" translation="Represents a last in, first out (LIFO) collection of objects.">Представляет коллекцию объектов, которая обслуживается в обратном порядке (LIFO).</span><span class="sxs-lookup"><span data-stu-id="434b2-177">Represents a last in, first out (LIFO) collection of objects.</span></span></td>
+</tr>
+</tbody>
+</table>
 
 
 

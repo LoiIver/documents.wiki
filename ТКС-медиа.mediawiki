@@ -38,10 +38,10 @@ WebAPI
 <tr> <td>Content </td> <td>Returns Content (which is automatically negotiated or specified by  		the developer as media type formatter or content type)</td> </tr>
  <tr> <td>Created </td> <td>Returns an HTTP 201</td> </tr> <tr> <td>InternalServerError </td> <td>Returns an HTTP 500 (“Internal Server Error”)</td> </tr> <tr> <td>Json </td> <td>Returns an HTTP 200 (“OK”) and provides the content formatted in  		JSON</td> </tr> <tr> <td>NotFound </td> <td>Returns an HTTP 404 (“Not Found”)</td> </tr> <tr> <td>Ok </td> <td>Returns an HTTP 200 (“OK”)</td> </tr> <tr> <td>Redirect </td> <td>Returns an HTTP 302 (“Found”)</td> </tr> <tr> <td>ResponseMessage </td> <td>Returns the provided HttpResponseMessage</td> </tr> <tr> <td>StatusCode </td> <td>Returns a response with provided HTTP status code and an empty  		response body</td> </tr> <tr> <td>Unauthorized </td> <td>Returns an HTTP 401 (“Unauthorized)</td> </tr> </tbody></table>
 
-<li> Hosting
-
 HTTP Verbs Web API Controllers by default dispatch to actions by HTTP verbs. Action names will start with one of the verb names (GET, PUT, POST, and DELETE). For instance, Get, GetBooks, and GetById will map to the verb name “GET”.
+<li> Hosting
 </ol>
+
 
 While MVC controllers can be consumed as services and do anything with additional coding, its main purpose is to build web HTML applications with some Ajax functions returning JSON data. On the other hand, Web API 2.0 is dedicated and specialized with transferring data and will be the optimal choice and the suitable development model that makes it easy to build RESTful services interface to different clients running on different platforms.
 

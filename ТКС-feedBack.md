@@ -9,11 +9,11 @@
 1. API Controllers decouples code from serialization of results: 
 API: 
 
-`public EventModel GetEvents(int quoteId, string market , string quote , int? pageNumber = null, int? pageSize = null)`
-`{`
-    `var model = _eventsManager.GetEvents(quoteId, market, quote ,pageNumber, pageSize);`
-    'return model;`
-`}`
+    `public EventModel GetEvents(int quoteId, string market , string quote , int? pageNumber = null, int? pageSize = null)`
+    `{`
+        `var model = _eventsManager.GetEvents(quoteId, market, quote ,pageNumber, pageSize);`
+        'return model;`
+    `}`
 1. Content negotiation: 
 Components called formatters serializes the data returned to the client. They are automatically selected based on the content of the Accept header of the incoming request. You can either use built- in formatter such as: JSON and Xml or replace them by modifying the configuration.
 Web API will resolve our objects to the suitable format using content negotiation.

@@ -53,11 +53,12 @@ When an interface method is explicitly implemented, it is no longer visible as a
 
 
 1. Какое отличие между ключевыми словами constant и readonly?
+public static readonly int Five = 5;
 
 1. Можно-ли изменить значение переменной помеченой как constant или readonly в рантайме?
 
 1. Можно-ли использовать ключевое слово this в static методе?
-Keyword "this" is not valid in a static [rp[erty, static method, or statuc ield initializer
+Keyword "this" is not valid in a static property, static method, or statuc ield initializer
 
 1. Что такое extension методы? Как их использовать?
 

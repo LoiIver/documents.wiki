@@ -14,3 +14,16 @@ Function Expression – объявление функции в контекст�
   `return a + b;`
 `}`
 
+
+ValidationModel
+
+
+IQueryable vs IEnumerable
+Decorator, Adaptor, Facade
+GC Dispose 
+Factorial 
+
+
+
+
+

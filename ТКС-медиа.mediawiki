@@ -1,1 +1,53 @@
+<h2>Зачем нужен IConnection, (abstract) BaseConnection, Connection?</h2>
+
+<h2>В чём разница между MVCController и WebAPIController</h2>
+
+<a href="http://www.c-sharpcorner.com/UploadFile/9405d4/asp-net-mvc-vs-web-api-2/">(в разрезе WebAPI 2.0)</a>
+
+<ol> 
+<li>API Controllers decouples code from serialization of results: API:
+
+<pre> 
+public EventModel GetEvents(int quoteId, string market , string quote , int? pageNumber = null, int? pageSize = null) 
+{ 
+    var model = _eventsManager.GetEvents(quoteId, market, quote ,pageNumber, pageSize); 
+    return model; 
+}
+</pre>
+<li> Content negotiation: Components called formatters serializes the data returned to the client. They are automatically selected based on the content of the Accept header of the incoming request. You can either use built- in formatter such as: JSON and Xml or replace them by modifying the configuration. Web API will resolve our objects to the suitable format using content negotiation. or actions that don’t match with one of those verbs, the default verb supported will be “POST”. Thus, we have to decorate all the actions that don’t meet with this naming conventions by one of the following attributes:
+<ul>
+<li>HttpGet
+<li>HttpPut
+<li>HttpPost
+<li>HttpDelete
+</ul>
+
+MVC Controllers by default dispatch actions by name. A specific action name in a controller will directly map to the URL.
+
+MVC
+
 <table style="outline: 0px; color: #333333; font-family: &quot;segoe UI&quot;; font-size: 13px; border-collapse: collapse;" border="1" cellspacing="1" bgcolor="#ffffff" width="100%"> <tbody style="outline: 0px;"> <tr style="outline: 0px;" bgcolor="#0270bf"> <td style="color: #ffffff;"><strong>Action Result </strong></td> <td><strong style="color: #ffffff;">Behavior</strong></td> </tr> <tr> <td>ContentResult </td> <td>Sends raw data to the browser. It serialize any content it receives.</td> </tr> <tr> <td>FileContentResult </td> <td>Sends the content of the file to the browser.</td> </tr> <tr> <td>FileStreamResult </td> <td>Sends the content of the file to the browser (which is represented  		using Stream object).</td> </tr> <tr> <td>HttpNotFoundResult </td> <td>Sends HTTP 404 response code (Resource was not found).</td> </tr> <tr> <td>HttpUnauthorizedResult </td> <td>Sends HTTP 401 response code (Unauthorized request).</td> </tr> <tr> <td>JavaScriptResult </td> <td>Sends JavaScript content to the browser.</td> </tr> <tr> <td>JsonResult</td> <td>Sends JSON result to the browser.</td> </tr> <tr> <td>ViewResult </td> <td>Send HTML content to the browser and represents a page view.</td> </tr> <tr> <td>PartialResult </td> <td>Sends HTML content to the browser that represents a part of the  		whole page view. </td> </tr> </tbody></table>
+
+
+WebAPI
+<table style="outline: 0px; color: #333333; font-family: &quot;segoe UI&quot;; font-size: 13px; border-collapse: collapse;" border="1" cellspacing="1" bgcolor="#ffffff" width="100%">
+<tbody style="outline: 0px;"> 
+<tr style="outline: 0px;" bgcolor="#0270bf"> <td style="color: #ffffff;"><strong>Method </strong></td> <td><span style="color: #ffffff;"><strong>Behavior</strong></span></td> </tr> 
+<tr> <td>BadRequest </td> <td>Returns an HTTP 400 (“Bad Request”)</td> </tr> 
+<tr> <td>Conflict </td> <td>Returns an HTTP 409 (“Conflict”)</td> </tr> 
+<tr> <td>Content </td> <td>Returns Content (which is automatically negotiated or specified by  		the developer as media type formatter or content type)</td> </tr>
+ <tr> <td>Created </td> <td>Returns an HTTP 201</td> </tr> <tr> <td>InternalServerError </td> <td>Returns an HTTP 500 (“Internal Server Error”)</td> </tr> <tr> <td>Json </td> <td>Returns an HTTP 200 (“OK”) and provides the content formatted in  		JSON</td> </tr> <tr> <td>NotFound </td> <td>Returns an HTTP 404 (“Not Found”)</td> </tr> <tr> <td>Ok </td> <td>Returns an HTTP 200 (“OK”)</td> </tr> <tr> <td>Redirect </td> <td>Returns an HTTP 302 (“Found”)</td> </tr> <tr> <td>ResponseMessage </td> <td>Returns the provided HttpResponseMessage</td> </tr> <tr> <td>StatusCode </td> <td>Returns a response with provided HTTP status code and an empty  		response body</td> </tr> <tr> <td>Unauthorized </td> <td>Returns an HTTP 401 (“Unauthorized)</td> </tr> </tbody></table>
+
+<li> Hosting
+
+HTTP Verbs Web API Controllers by default dispatch to actions by HTTP verbs. Action names will start with one of the verb names (GET, PUT, POST, and DELETE). For instance, Get, GetBooks, and GetById will map to the verb name “GET”.
+</ol>
+
+While MVC controllers can be consumed as services and do anything with additional coding, its main purpose is to build web HTML applications with some Ajax functions returning JSON data. On the other hand, Web API 2.0 is dedicated and specialized with transferring data and will be the optimal choice and the suitable development model that makes it easy to build RESTful services interface to different clients running on different platforms.
+
+
+<h2>Какие бывают коллекции?</h2>
+
+string.internal
+
+

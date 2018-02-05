@@ -48,6 +48,8 @@ While MVC controllers can be consumed as services and do anything with additiona
 
 <h2>Какие бывают коллекции?</h2>
 
-string.internal
+<h2>string.intern</h2>
+
+https://habrahabr.ru/post/348286/
 
 

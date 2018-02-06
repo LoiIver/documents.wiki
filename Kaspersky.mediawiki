@@ -83,6 +83,6 @@ Factorial
 </tbody>
 </table>
 
-
+http://www.dotnettricks.com/learn/linq/ienumerable-vs-iqueryable
 
 
